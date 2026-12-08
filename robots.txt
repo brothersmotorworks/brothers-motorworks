@@ -1,0 +1,7 @@
+# PREVIEW: blocks all crawlers while on a temporary URL. At launch, restore the commented rules.
+User-agent: *
+Disallow: /
+
+# User-agent: *
+# Allow: /
+# Sitemap: https://brosmotorworks.com/sitemap.xml
