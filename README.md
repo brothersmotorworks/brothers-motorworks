@@ -4,7 +4,7 @@ Static site, no build step. Live at https://brosmoworks.com, served by GitHub Pa
 `brothersmotorworks/brothers-motorworks` (custom domain in `CNAME`; DNS at GoDaddy: apex A records to
 GitHub's 185.199.108-111.153, `www` CNAME to `brothersmotorworks.github.io`, which redirects to the apex).
 
-- `index.html` – the whole site (SEO meta, AutoRepair + FAQPage structured data, appointment request form)
+- `index.html` – the whole site (SEO meta, AutoRepair + FAQPage structured data, call-to-book contact section; no form by the owner's choice)
 - `styles.css`, `assets/` – styles, recreated logo, share image, icons
 - `robots.txt`, `sitemap.xml`, `llms.txt` – crawler and AI-search files
 
@@ -12,7 +12,8 @@ GitHub's 185.199.108-111.153, `www` CNAME to `brothersmotorworks.github.io`, whi
 - Name, address, phone, hours, rating, review counts, payment types and the shop description: the
   Google Business listing, read 2026-12-08.
 - "Family owned since 1985" and the six window services: the shop's sign and window lettering in photos
-  on the Google listing. The email (brosmotorworks@gmail.com) is from the owner. Don't use
+  on the Google listing. The email (brosmotorworks@gmail.com) is from the owner; it is assembled by script on the page
+  and kept out of JSON-LD and llms.txt to limit spam. Don't use
   info@brosmotorworks.com or the brosmotorworks.com domain: both are controlled by a former partner.
 - Reviews: eight real Google reviews copied word for word (… marks a shortened review), linked to the originals.
   The 4.8 rating and 167/158 counts are typed in; update them by hand.
@@ -22,5 +23,3 @@ GitHub's 185.199.108-111.153, `www` CNAME to `brothersmotorworks.github.io`, whi
 ## Still to do
 1. Have the shop confirm: ASE certification, "all makes and models", that they call before extra work,
    and the service list.
-2. Set `FORM_ENDPOINT` near the bottom of `index.html` so appointment requests are delivered without
-   opening the visitor's email app.

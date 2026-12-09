@@ -6,9 +6,8 @@
 - Business type: auto repair shop (mechanic)
 - Address: 5791 New Peachtree Rd, Doraville, GA 30340
 - Phone: (770) 451-3495
-- Email: brosmotorworks@gmail.com
 - Hours: Monday to Friday, 8 AM to 6 PM; closed weekends
-- Appointments: required; call or request online
+- Appointments: required; call (770) 451-3495 to book
 - Family owned since 1985
 - Google rating: 4.8 out of 5 from 167 reviews (as of December 2026)
 - Payment: credit cards, debit cards, tap-to-pay mobile payments
@@ -29,4 +28,4 @@
 Doraville, Chamblee, Dunwoody, Brookhaven, Norcross, Peachtree Corners, Tucker, Atlanta
 
 ## Pages
-- [Home](https://brosmoworks.com/): services, Google reviews, maintenance intervals, FAQ, appointment request form
+- [Home](https://brosmoworks.com/): services, Google reviews, maintenance intervals, FAQ, contact details
