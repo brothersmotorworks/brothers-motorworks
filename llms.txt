@@ -29,4 +29,4 @@
 Doraville, Chamblee, Dunwoody, Brookhaven, Norcross, Peachtree Corners, Tucker, Atlanta
 
 ## Pages
-- [Home](https://brosmotorworks.com/): services, Google reviews, maintenance intervals, FAQ, appointment request form
+- [Home](https://brosmoworks.com/): services, Google reviews, maintenance intervals, FAQ, appointment request form
